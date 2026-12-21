@@ -47,14 +47,13 @@
         }, false);
         //var box = document.getElementById("em");
         var em = document.getElementById("em");
-        em.addEventListener("click", function () {
+        em.addEventListener("click", function (e) {
             alert("em");
-            stopPropagation();//阻止事件冒泡
+            e.stopPropagation();//阻止事件冒泡
         }, false);
-        box.addEventListener("mousemove", function () {
-            h2.innerHTML="鼠标在盒子内易懂的坐标是："
-            e.clientx + "," + e.clienty + "<br>鼠标在盒子内的坐标是："
-            + (e.offsetx) + "," + (e.offsety);
+        box.addEventListener("mousemove", function (e) {
+            h2.innerHTML = "鼠标在盒子内的坐标是：" + e.clientX + "," + e.clientY
+                + "<br>鼠标相对盒子的坐标是：" + e.offsetX + "," + e.offsetY;
         }, true); //false表示冒泡，true表示捕获
     input.addEventListener("keydown", function (e) {
         alert("按下了键盘" + e.key+"键");
