@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>吴慧贤的《高级网页设计》课堂实践</title>
+  <title>吴慧贤的《高级网页设计》课堂实践 · 24 个网页 22 个作品</title>
   <style>
     :root {
       --page-bg: #f6f8fb;
@@ -108,19 +108,30 @@
 
     .top-nav {
       display: flex;
-      gap: 12px;
+      gap: 8px;
       align-items: center;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
+      max-width: 58%;
+      overflow-x: auto;
+      padding: 2px 2px 6px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .top-nav::-webkit-scrollbar {
+      display: none;
     }
 
     .top-nav a {
+      flex: 0 0 auto;
       color: var(--muted);
       font-weight: 600;
-      font-size: 14px;
-      padding: 11px 16px;
+      font-size: 13px;
+      padding: 9px 14px;
       border-radius: 30px;
       transition: 0.3s ease;
       border: 1px solid transparent;
+      white-space: nowrap;
     }
 
     .top-nav a:hover,
@@ -577,6 +588,11 @@
         flex-direction: column;
       }
 
+      .top-nav {
+        max-width: 100%;
+        width: 100%;
+      }
+
       .hero {
         min-height: auto;
       }
@@ -598,7 +614,7 @@
       <div class="brand">
         <div class="brand-mark">吴</div>
         <div class="brand-text">
-          <div class="kicker">Advanced Web Design</div>
+          <div class="kicker">Advanced Web Design · 24 个网页</div>
           <div class="title">吴慧贤的《高级网页设计》课堂实践</div>
         </div>
       </div>
@@ -608,6 +624,17 @@
         <a href="flex布局复习.html">Flex复习</a>
         <a href="font/demo_index.html">字体图标</a>
         <a href="svg.html">SVG图标</a>
+        <a href="iconfont-1.html">字体图标标本</a>
+        <a href="iconfont-2.html">SVG标本</a>
+        <a href="iconfont-3.html">移动导航·字体</a>
+        <a href="iconfont-4.html">移动导航·SVG</a>
+        <a href="data%20Type.html">数据类型</a>
+        <a href="function005.html">JS函数</a>
+        <a href="obg005.html">JS对象</a>
+        <a href="js-boj-apply.html">对象应用</a>
+        <a href="JS-obj-fun005.html">内部对象</a>
+        <a href="function.apply.html">抓小球</a>
+        <a href="event005.html">事件冒泡</a>
         <a href="tab-news.html">Tab选项卡</a>
         <a href="whx_suv_news.html">SUV版块</a>
         <a href="swiper-task.html">Swiper轮播</a>
@@ -615,18 +642,20 @@
         <a href="whx_poems.html">诗歌数据</a>
         <a href="whx_mobile_events.html">触摸事件</a>
         <a href="whx_image_links.html">界面展示</a>
+        <a href="whx_task2_creative.html">电影墙</a>
+        <a href="whx_task3_cruise.html">滚轮翻页</a>
       </nav>
     </header>
 
     <section class="hero">
       <section class="hero-copy">
-        <div class="section-label">课堂实践 · 课程目录</div>
+        <div class="section-label">课堂实践 · 22 个作品 · 6 个方向</div>
         <h1>
           高级网页设计
           <span>课堂实践清单</span>
         </h1>
         <p class="hero-description">
-          本页面汇总吴慧贤《高级网页设计》课堂实践的本地网页资源，涵盖布局复习、图标应用与 JavaScript 基础实践，持续更新更多教学内容。
+          本页面汇总吴慧贤《高级网页设计》课堂实践的 22 个作品页面，覆盖布局与图标、JavaScript 基础、组件与版块、本地数据服务、移动端交互、综合创作六个方向，导航栏可直接进入全部 24 个网页。
         </p>
 
         <div class="hero-actions">
@@ -636,16 +665,16 @@
 
         <div class="hero-stats">
           <div class="stat">
-            <strong>07</strong>
-            <span>已完成网页</span>
+            <strong>24</strong>
+            <span>全部网页</span>
           </div>
           <div class="stat">
-            <strong>08</strong>
-            <span>课堂模块</span>
+            <strong>22</strong>
+            <span>课堂作品</span>
           </div>
           <div class="stat">
-            <strong>01</strong>
-            <span>实践首页</span>
+            <strong>06</strong>
+            <span>实践方向</span>
           </div>
         </div>
       </section>
@@ -654,10 +683,12 @@
         <div class="panel-label">课堂实践</div>
         <div class="panel-title">网页设计学习记录</div>
         <div class="lesson-lines">
-          <div class="lesson-line"><span></span>Flex 布局复习</div>
-          <div class="lesson-line"><span></span>字体图标应用</div>
-          <div class="lesson-line"><span></span>SVG 图标制作</div>
-          <div class="lesson-line"><span></span>其余模块后续在增加</div>
+          <div class="lesson-line"><span></span>布局与图标 · 7 页</div>
+          <div class="lesson-line"><span></span>JavaScript 基础 · 7 页</div>
+          <div class="lesson-line"><span></span>组件与版块 · 3 页</div>
+          <div class="lesson-line"><span></span>本地数据服务 · 1 页</div>
+          <div class="lesson-line"><span></span>移动端交互 · 2 页</div>
+          <div class="lesson-line"><span></span>综合创作 · 2 页</div>
         </div>
       </aside>
     </section>
